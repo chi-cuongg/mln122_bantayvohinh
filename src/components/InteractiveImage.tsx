@@ -84,15 +84,11 @@ export function InteractiveImage() {
               If the user provides public/product.jpg, next/image would be ideal:
               <Image src="/product.jpg" alt="Mô hình Bàn tay vô hình" fill className="object-cover" />
             */}
-            <img 
+            <Image
               src="/product.jpg" 
               alt="Mô hình Bàn tay vô hình"
-              className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
-              onError={(e) => {
-                // Fallback if image doesn't exist yet
-                e.currentTarget.src = "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=2070&auto=format&fit=crop";
-                e.currentTarget.classList.add("opacity-50");
-              }}
+              fill
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
             />
             
             {/* Overlay gradient for better hotspot visibility */}
