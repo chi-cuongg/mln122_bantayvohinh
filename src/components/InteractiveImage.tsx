@@ -84,11 +84,10 @@ export function InteractiveImage() {
               If the user provides public/product.jpg, next/image would be ideal:
               <Image src="/product.jpg" alt="Mô hình Bàn tay vô hình" fill className="object-cover" />
             */}
-            <Image
-              src="/product.jpg" 
+            <img
+              src={process.env.NODE_ENV === "production" ? "/mln122_bantayvohinh/product.jpg" : "/product.jpg"} 
               alt="Mô hình Bàn tay vô hình"
-              fill
-              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+              className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
             />
             
             {/* Overlay gradient for better hotspot visibility */}
