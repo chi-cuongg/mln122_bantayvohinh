@@ -10,7 +10,7 @@ export default function Home() {
       <InteractiveImage />
 
       {/* Philosophy Section */}
-      <section className="py-24 bg-card px-4 md:px-8 relative overflow-hidden">
+      <section className="py-16 md:py-24 bg-card px-4 md:px-8 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none" />
         <div className="container mx-auto max-w-5xl relative z-10">
           <div className="flex items-center gap-4 mb-8">
@@ -57,7 +57,7 @@ export default function Home() {
       </section>
 
       {/* Tech / Making of Section */}
-      <section className="py-24 bg-background px-4 md:px-8 border-t border-border/40">
+      <section className="py-16 md:py-24 bg-background px-4 md:px-8 border-t border-border/40">
         <div className="container mx-auto max-w-5xl">
           <div className="flex flex-col items-center text-center mb-16">
             <div className="p-3 bg-accent/10 rounded-xl text-accent mb-6 inline-flex">

@@ -27,10 +27,10 @@ export function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="max-w-4xl"
         >
-          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-foreground mb-6 drop-shadow-sm">
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-foreground mb-4 md:mb-6 drop-shadow-sm px-2">
             Bàn Tay <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Vô Hình</span>
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground mb-10 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-2xl text-muted-foreground mb-8 md:mb-10 max-w-2xl mx-auto leading-relaxed px-4">
             Khám phá triết lý của Adam Smith qua mô hình trực quan về cơ chế thị trường tự điều tiết, cung – cầu và sự cân bằng kinh tế.
           </p>
           
